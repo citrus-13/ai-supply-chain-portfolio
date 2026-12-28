@@ -1,0 +1,13 @@
+region,partner,shipments,observed_late,observed_late_pct,missing_scan,avg_last_event_age_hours
+Germany,Partner C,35,19,54.29,9,21.7
+France,Partner C,31,14,45.16,8,30.5
+Belgium,Partner C,29,13,44.83,6,23.6
+Germany,Partner A,36,15,41.67,6,22.3
+Germany,Partner B,62,21,33.87,8,22.8
+Belgium,Partner B,33,11,33.33,4,25.5
+Netherlands,Partner B,36,12,33.33,7,23.7
+Belgium,Partner A,49,15,30.61,4,22.0
+Netherlands,Partner C,50,13,26.0,8,19.0
+France,Partner B,39,10,25.64,1,18.9
+France,Partner A,37,8,21.62,5,17.2
+Netherlands,Partner A,43,9,20.93,8,18.2

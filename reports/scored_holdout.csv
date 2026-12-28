@@ -1,0 +1,121 @@
+shipment_id,region,partner,dispatch_age_hours,last_event_age_hours,missing_first_scan,failed_attempt,prior_partner_delay_pct,actual_late,predicted_risk,flagged,signals,suggested_human_follow_up
+SIM-0161,France,Partner C,69,69,1,0,26,1,0.960086,1,dispatch_age_hours; missing_first_scan,Verify handover and request physical scan.
+SIM-0185,Germany,Partner B,68,68,1,0,6,1,0.887033,1,dispatch_age_hours; missing_first_scan,Verify handover and request physical scan.
+SIM-0341,Germany,Partner C,51,51,1,0,25,1,0.872694,1,dispatch_age_hours; missing_first_scan,Verify handover and request physical scan.
+SIM-0385,Germany,Partner C,53,53,1,0,19,1,0.851044,1,dispatch_age_hours; missing_first_scan,Verify handover and request physical scan.
+SIM-0209,Germany,Partner A,56,56,1,0,10,1,0.812987,1,dispatch_age_hours; missing_first_scan,Verify handover and request physical scan.
+SIM-0133,Belgium,Partner B,58,45,0,1,16,1,0.810071,1,dispatch_age_hours; failed_attempt,Review failed delivery and confirm next delivery option.
+SIM-0257,Germany,Partner A,45,45,1,0,16,0,0.740848,1,dispatch_age_hours; missing_first_scan,Verify handover and request physical scan.
+SIM-0217,Germany,Partner C,68,49,0,0,23,1,0.736504,1,dispatch_age_hours; prior_partner_delay_pct,Request latest event and verify estimated arrival.
+SIM-0249,Belgium,Partner C,47,47,1,0,13,0,0.736160,1,dispatch_age_hours; missing_first_scan,Verify handover and request physical scan.
+SIM-0345,Germany,Partner B,53,53,1,0,5,1,0.732220,1,dispatch_age_hours; missing_first_scan,Verify handover and request physical scan.
+SIM-0097,Belgium,Partner A,58,47,0,1,5,1,0.713571,1,dispatch_age_hours; failed_attempt,Review failed delivery and confirm next delivery option.
+SIM-0149,France,Partner A,50,50,1,0,7,1,0.713151,1,dispatch_age_hours; missing_first_scan,Verify handover and request physical scan.
+SIM-0169,Netherlands,Partner C,36,34,0,1,29,0,0.709298,1,dispatch_age_hours; prior_partner_delay_pct,Review failed delivery and confirm next delivery option.
+SIM-0193,Germany,Partner A,55,38,0,1,10,1,0.700903,1,dispatch_age_hours; failed_attempt,Review failed delivery and confirm next delivery option.
+SIM-0005,Belgium,Partner C,66,29,0,0,28,0,0.686900,1,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0157,Germany,Partner C,61,13,0,1,13,1,0.683552,1,dispatch_age_hours; failed_attempt,Review failed delivery and confirm next delivery option.
+SIM-0405,Belgium,Partner B,70,4,0,1,5,1,0.640755,1,dispatch_age_hours; failed_attempt,Review failed delivery and confirm next delivery option.
+SIM-0013,Netherlands,Partner C,48,9,0,1,20,0,0.612034,1,dispatch_age_hours; failed_attempt,Review failed delivery and confirm next delivery option.
+SIM-0221,Germany,Partner A,50,44,0,1,4,0,0.605610,1,dispatch_age_hours; failed_attempt,Review failed delivery and confirm next delivery option.
+SIM-0125,Netherlands,Partner C,25,25,1,0,29,1,0.598286,1,missing_first_scan; prior_partner_delay_pct,Verify handover and request physical scan.
+SIM-0445,Germany,Partner A,59,56,0,0,16,1,0.595932,1,dispatch_age_hours; last_event_age_hours,Request latest event and verify estimated arrival.
+SIM-0041,Germany,Partner C,34,34,1,0,16,1,0.578205,1,dispatch_age_hours; missing_first_scan,Verify handover and request physical scan.
+SIM-0321,Germany,Partner B,35,35,1,0,13,1,0.555846,1,dispatch_age_hours; missing_first_scan,Verify handover and request physical scan.
+SIM-0289,Netherlands,Partner C,50,36,0,0,28,1,0.547764,1,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0325,Germany,Partner B,56,41,0,0,20,1,0.537628,1,dispatch_age_hours; prior_partner_delay_pct,Request latest event and verify estimated arrival.
+SIM-0245,Belgium,Partner A,67,44,0,0,9,1,0.535329,1,dispatch_age_hours; last_event_age_hours,Request latest event and verify estimated arrival.
+SIM-0145,Netherlands,Partner C,62,30,0,0,18,0,0.523811,1,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0389,France,Partner B,36,36,1,0,9,0,0.520137,1,dispatch_age_hours; missing_first_scan,Verify handover and request physical scan.
+SIM-0353,Belgium,Partner B,66,53,0,0,5,1,0.517675,1,dispatch_age_hours; last_event_age_hours,Request latest event and verify estimated arrival.
+SIM-0421,Netherlands,Partner C,66,2,0,0,25,0,0.517522,1,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0081,France,Partner C,63,1,0,0,28,1,0.517214,1,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0461,Belgium,Partner C,50,40,0,0,24,0,0.515923,1,dispatch_age_hours; prior_partner_delay_pct,Request latest event and verify estimated arrival.
+SIM-0281,Germany,Partner B,66,51,0,0,5,1,0.507355,1,dispatch_age_hours; last_event_age_hours,Request latest event and verify estimated arrival.
+SIM-0101,Germany,Partner C,62,14,0,0,22,1,0.493851,0,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0433,Belgium,Partner A,49,26,0,1,3,1,0.489586,0,dispatch_age_hours; failed_attempt,Review failed delivery and confirm next delivery option.
+SIM-0229,Germany,Partner B,56,45,0,0,14,1,0.479411,0,dispatch_age_hours; last_event_age_hours,Request latest event and verify estimated arrival.
+SIM-0077,Netherlands,Partner B,31,31,1,0,12,1,0.476123,0,missing_first_scan; dispatch_age_hours,Verify handover and request physical scan.
+SIM-0141,Belgium,Partner B,68,7,0,0,16,1,0.448184,0,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0029,Germany,Partner B,70,19,0,0,8,0,0.428266,0,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0333,Belgium,Partner A,54,42,0,0,13,1,0.428170,0,dispatch_age_hours; last_event_age_hours,Request latest event and verify estimated arrival.
+SIM-0237,Belgium,Partner C,41,39,0,0,25,0,0.420733,0,dispatch_age_hours; prior_partner_delay_pct,Request latest event and verify estimated arrival.
+SIM-0201,Germany,Partner A,63,21,0,0,12,0,0.410907,0,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0437,Netherlands,Partner B,58,11,0,0,20,0,0.406977,0,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0365,Germany,Partner B,59,40,0,0,7,1,0.397563,0,dispatch_age_hours; last_event_age_hours,Request latest event and verify estimated arrival.
+SIM-0045,Netherlands,Partner B,25,24,0,1,16,0,0.375991,0,failed_attempt; dispatch_age_hours,Review failed delivery and confirm next delivery option.
+SIM-0153,France,Partner C,53,28,0,0,14,1,0.360777,0,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0301,Belgium,Partner A,47,41,0,0,14,1,0.358823,0,dispatch_age_hours; last_event_age_hours,Request latest event and verify estimated arrival.
+SIM-0189,Belgium,Partner A,49,49,0,0,9,0,0.357530,0,dispatch_age_hours; last_event_age_hours,Request latest event and verify estimated arrival.
+SIM-0181,Germany,Partner A,68,13,0,0,6,0,0.351958,0,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0397,Germany,Partner B,47,45,0,0,11,0,0.341691,0,dispatch_age_hours; last_event_age_hours,Request latest event and verify estimated arrival.
+SIM-0113,Netherlands,Partner B,56,18,0,0,13,1,0.333438,0,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0297,Belgium,Partner B,61,28,0,0,4,0,0.325403,0,dispatch_age_hours; last_event_age_hours,Monitor shipment and check promised delivery time.
+SIM-0033,Netherlands,Partner C,52,26,0,0,12,1,0.317619,0,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0129,Germany,Partner A,31,13,0,1,10,1,0.315911,0,dispatch_age_hours; failed_attempt,Review failed delivery and confirm next delivery option.
+SIM-0393,Netherlands,Partner A,21,20,0,1,16,1,0.315644,0,failed_attempt; dispatch_age_hours,Review failed delivery and confirm next delivery option.
+SIM-0377,France,Partner A,22,22,1,0,10,0,0.309557,0,missing_first_scan; dispatch_age_hours,Verify handover and request physical scan.
+SIM-0137,Netherlands,Partner C,42,9,0,0,26,0,0.301415,0,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0329,Netherlands,Partner C,6,6,1,0,29,0,0.295012,0,missing_first_scan; prior_partner_delay_pct,Verify handover and request physical scan.
+SIM-0313,Netherlands,Partner B,50,26,0,0,11,0,0.287062,0,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0073,Belgium,Partner A,55,16,0,0,10,0,0.281294,0,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0453,Germany,Partner B,56,29,0,0,4,0,0.281060,0,dispatch_age_hours; last_event_age_hours,Monitor shipment and check promised delivery time.
+SIM-0349,Netherlands,Partner C,17,17,1,0,13,0,0.273217,0,missing_first_scan; dispatch_age_hours,Verify handover and request physical scan.
+SIM-0021,Belgium,Partner A,49,35,0,0,6,0,0.262473,0,dispatch_age_hours; last_event_age_hours,Monitor shipment and check promised delivery time.
+SIM-0057,Netherlands,Partner A,47,47,0,0,3,0,0.262011,0,dispatch_age_hours; last_event_age_hours,Request latest event and verify estimated arrival.
+SIM-0429,France,Partner C,46,5,0,0,20,0,0.258392,0,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0109,France,Partner B,48,23,0,0,11,1,0.256550,0,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0213,Germany,Partner A,46,12,0,0,17,0,0.255845,0,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0117,Netherlands,Partner B,49,36,0,0,4,0,0.246425,0,dispatch_age_hours; last_event_age_hours,Monitor shipment and check promised delivery time.
+SIM-0269,Germany,Partner A,58,18,0,0,3,0,0.244769,0,dispatch_age_hours; last_event_age_hours,Monitor shipment and check promised delivery time.
+SIM-0225,Netherlands,Partner C,46,20,0,0,12,0,0.237646,0,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0053,France,Partner B,46,9,0,0,16,0,0.234644,0,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0173,Germany,Partner C,45,11,0,0,16,0,0.233773,0,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0361,Germany,Partner B,47,30,0,0,6,1,0.226401,0,dispatch_age_hours; last_event_age_hours,Monitor shipment and check promised delivery time.
+SIM-0305,Germany,Partner B,13,13,0,1,17,1,0.225290,0,failed_attempt; prior_partner_delay_pct,Review failed delivery and confirm next delivery option.
+SIM-0309,Netherlands,Partner B,18,6,0,1,14,0,0.213028,0,failed_attempt; dispatch_age_hours,Review failed delivery and confirm next delivery option.
+SIM-0425,Belgium,Partner A,41,14,0,0,16,1,0.212517,0,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0261,Germany,Partner B,57,3,0,0,5,0,0.201427,0,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0417,Belgium,Partner C,26,21,0,0,23,0,0.184037,0,prior_partner_delay_pct; dispatch_age_hours,Monitor shipment and check promised delivery time.
+SIM-0061,Netherlands,Partner B,32,19,0,0,18,0,0.179942,0,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0285,Germany,Partner C,16,5,0,1,12,0,0.178724,0,failed_attempt; dispatch_age_hours,Review failed delivery and confirm next delivery option.
+SIM-0317,Belgium,Partner C,27,2,0,0,28,0,0.171888,0,prior_partner_delay_pct; dispatch_age_hours,Monitor shipment and check promised delivery time.
+SIM-0017,France,Partner A,48,14,0,0,4,0,0.165439,0,dispatch_age_hours; last_event_age_hours,Monitor shipment and check promised delivery time.
+SIM-0233,Belgium,Partner B,31,28,0,0,12,1,0.155403,0,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0001,Belgium,Partner C,22,12,0,0,26,1,0.154224,0,prior_partner_delay_pct; dispatch_age_hours,Monitor shipment and check promised delivery time.
+SIM-0105,Germany,Partner C,25,11,0,0,23,0,0.149069,0,prior_partner_delay_pct; dispatch_age_hours,Monitor shipment and check promised delivery time.
+SIM-0449,Netherlands,Partner A,30,23,0,0,13,0,0.143118,0,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0357,France,Partner C,24,22,0,0,18,0,0.138945,0,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0337,Germany,Partner B,32,25,0,0,9,0,0.133943,0,dispatch_age_hours; last_event_age_hours,Monitor shipment and check promised delivery time.
+SIM-0085,Germany,Partner B,45,4,0,0,5,0,0.128903,0,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0381,Netherlands,Partner A,30,21,0,0,10,0,0.120380,0,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0009,Belgium,Partner A,21,15,0,0,20,0,0.119007,0,prior_partner_delay_pct; dispatch_age_hours,Monitor shipment and check promised delivery time.
+SIM-0373,Netherlands,Partner A,4,2,0,1,14,0,0.115510,0,failed_attempt; prior_partner_delay_pct,Review failed delivery and confirm next delivery option.
+SIM-0477,Netherlands,Partner A,24,16,0,0,16,0,0.113723,0,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0089,Germany,Partner A,24,18,0,0,15,0,0.112586,0,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0457,Belgium,Partner C,21,4,0,0,22,0,0.106807,0,prior_partner_delay_pct; dispatch_age_hours,Monitor shipment and check promised delivery time.
+SIM-0025,France,Partner A,16,16,0,0,20,0,0.098676,0,prior_partner_delay_pct; dispatch_age_hours,Monitor shipment and check promised delivery time.
+SIM-0253,Germany,Partner A,9,1,0,1,5,0,0.091188,0,failed_attempt; dispatch_age_hours,Review failed delivery and confirm next delivery option.
+SIM-0205,Belgium,Partner A,24,23,0,0,7,0,0.084524,0,dispatch_age_hours; last_event_age_hours,Monitor shipment and check promised delivery time.
+SIM-0093,Germany,Partner A,19,4,0,0,16,0,0.073651,0,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0265,France,Partner B,28,8,0,0,6,0,0.071744,0,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0121,Belgium,Partner A,22,1,0,0,14,0,0.071713,0,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0441,Netherlands,Partner B,23,21,0,0,5,0,0.070755,0,dispatch_age_hours; last_event_age_hours,Monitor shipment and check promised delivery time.
+SIM-0065,Netherlands,Partner B,14,5,0,0,18,0,0.066807,0,prior_partner_delay_pct; dispatch_age_hours,Monitor shipment and check promised delivery time.
+SIM-0293,France,Partner B,18,11,0,0,12,0,0.066357,0,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0409,Netherlands,Partner C,17,3,0,0,16,0,0.066304,0,prior_partner_delay_pct; dispatch_age_hours,Monitor shipment and check promised delivery time.
+SIM-0401,France,Partner B,20,14,0,0,8,0,0.062955,0,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0197,France,Partner A,21,6,0,0,10,0,0.062146,0,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0465,Netherlands,Partner C,5,3,0,0,25,0,0.061507,0,prior_partner_delay_pct; dispatch_age_hours,Monitor shipment and check promised delivery time.
+SIM-0069,Netherlands,Partner A,15,2,0,0,16,0,0.059643,0,prior_partner_delay_pct; dispatch_age_hours,Monitor shipment and check promised delivery time.
+SIM-0473,Germany,Partner B,21,5,0,0,8,0,0.055199,0,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0369,Germany,Partner C,13,8,0,0,12,0,0.050363,0,prior_partner_delay_pct; dispatch_age_hours,Monitor shipment and check promised delivery time.
+SIM-0037,Netherlands,Partner A,7,3,0,0,19,0,0.049802,0,prior_partner_delay_pct; dispatch_age_hours,Monitor shipment and check promised delivery time.
+SIM-0241,France,Partner B,19,13,0,0,4,0,0.048445,0,dispatch_age_hours; last_event_age_hours,Monitor shipment and check promised delivery time.
+SIM-0165,France,Partner B,19,7,0,0,4,1,0.043042,0,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0049,Netherlands,Partner C,8,5,0,0,12,1,0.038067,0,prior_partner_delay_pct; dispatch_age_hours,Monitor shipment and check promised delivery time.
+SIM-0413,Netherlands,Partner A,7,7,0,0,12,0,0.037890,0,prior_partner_delay_pct; dispatch_age_hours,Monitor shipment and check promised delivery time.
+SIM-0277,Netherlands,Partner B,15,1,0,0,7,0,0.037246,0,dispatch_age_hours; prior_partner_delay_pct,Monitor shipment and check promised delivery time.
+SIM-0273,Netherlands,Partner C,8,3,0,0,12,0,0.036583,0,prior_partner_delay_pct; dispatch_age_hours,Monitor shipment and check promised delivery time.
+SIM-0177,France,Partner A,4,2,0,0,9,0,0.025728,0,prior_partner_delay_pct; dispatch_age_hours,Monitor shipment and check promised delivery time.
+SIM-0469,Netherlands,Partner A,5,3,0,0,6,0,0.023541,0,prior_partner_delay_pct; dispatch_age_hours,Monitor shipment and check promised delivery time.

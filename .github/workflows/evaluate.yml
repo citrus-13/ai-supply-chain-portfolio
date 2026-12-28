@@ -1,0 +1,53 @@
+name: Evaluate portfolio
+on:
+  push:
+    branches: [main]
+    paths: ['src/**','sql/**','tests/**','reports/**','.github/workflows/evaluate.yml']
+  pull_request:
+    paths: ['src/**','sql/**','tests/**','reports/**','.github/workflows/evaluate.yml']
+  workflow_dispatch:
+    inputs:
+      scenario_seed:
+        description: Synthetic scenario seed (integer)
+        default: '7312026'
+        type: string
+      scenario_records:
+        description: Synthetic records (from 80 to 2000)
+        default: '480'
+        type: string
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - name: Run unit tests
+        run: python -B -m unittest discover -s tests -v
+      - name: Regenerate default outputs and detect drift
+        run: |
+          python -B src/report.py
+          git diff --exit-code -- reports/
+      - name: Generate scenario summary
+        env:
+          SCENARIO_SEED: ${{ inputs.scenario_seed || '7312026' }}
+          SCENARIO_RECORDS: ${{ inputs.scenario_records || '480' }}
+        run: |
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          import sys
+          sys.path.insert(0,'src')
+          from report import generate_report
+          seed=int(os.environ['SCENARIO_SEED'])
+          records=int(os.environ['SCENARIO_RECORDS'])
+          assert 80 <= records <= 2000, 'Choose between 80 and 2000 synthetic records.'
+          result=Path(os.environ['RUNNER_TEMP'])/'portfolio-scenario'
+          generate_report(result, seed, records)
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a',encoding='utf-8') as f:
+              f.write((result/'evaluation.md').read_text())
+          PY

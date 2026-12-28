@@ -1,0 +1,65 @@
+{
+  "dataset": "synthetic",
+  "seed": 7312026,
+  "rows": 480,
+  "training_rows": 360,
+  "held_out_rows": 120,
+  "thresholds": {
+    "0.35": {
+      "rows": 120,
+      "flagged": 49,
+      "observed_late": 44,
+      "tp": 32,
+      "tn": 59,
+      "fp": 17,
+      "fn": 12,
+      "accuracy": 0.7583333333333333,
+      "precision": 0.6530612244897959,
+      "recall": 0.7272727272727273
+    },
+    "0.5": {
+      "rows": 120,
+      "flagged": 33,
+      "observed_late": 44,
+      "tp": 23,
+      "tn": 66,
+      "fp": 10,
+      "fn": 21,
+      "accuracy": 0.7416666666666667,
+      "precision": 0.696969696969697,
+      "recall": 0.5227272727272727
+    },
+    "0.7": {
+      "rows": 120,
+      "flagged": 14,
+      "observed_late": 44,
+      "tp": 11,
+      "tn": 73,
+      "fp": 3,
+      "fn": 33,
+      "accuracy": 0.7,
+      "precision": 0.7857142857142857,
+      "recall": 0.25
+    }
+  },
+  "majority_baseline": {
+    "rows": 120,
+    "flagged": 0,
+    "observed_late": 44,
+    "tp": 0,
+    "tn": 76,
+    "fp": 0,
+    "fn": 44,
+    "accuracy": 0.6333333333333333,
+    "precision": 0.0,
+    "recall": 0.0
+  },
+  "model_weights": [
+    -4.333782033,
+    3.3236803594,
+    1.4870408896,
+    1.5352947836,
+    1.3352775752,
+    1.579062875
+  ]
+}
